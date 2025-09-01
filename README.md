@@ -21,7 +21,7 @@ A simple and easy-to-use Python tool with a graphical user interface to convert 
 
 1. **Clone or download the project:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/adward2013/PDF-Converter
    cd PDF-Converter
    ```
 
